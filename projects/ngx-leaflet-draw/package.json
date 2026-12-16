@@ -1,7 +1,7 @@
 {
   "name": "@bluehalo/ngx-leaflet-draw",
   "description": "Angular.io components for the Leaflet Draw plugin",
-  "version": "22.0.0",
+  "version": "22.1.0",
   "author": "BlueHalo",
   "copyright": "Copyright (c) BlueHalo LLC",
   "license": "MIT",

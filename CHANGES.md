@@ -1,5 +1,8 @@
 # Changelog
 
+## 22.1.0
+Upgrade to Angular.io 22.3.3.
+
 ## 22.0.0
 Support for Angular.io 22.
 
